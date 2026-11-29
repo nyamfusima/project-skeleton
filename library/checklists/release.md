@@ -1,0 +1,12 @@
+# Release checklist
+- [ ] Acceptance criteria verified
+- [ ] Lint, types, tests and production build run
+- [ ] Known failures and skipped checks documented
+- [ ] Secrets and environment configuration verified
+- [ ] Migrations reviewed, tested and backed up
+- [ ] Auth, permissions, CORS and rate limits checked
+- [ ] Health checks, logs, monitoring and alerts configured
+- [ ] Staging/preview critical flows smoke-tested
+- [ ] Domain, TLS, redirects and integrations verified
+- [ ] Rollback/forward-fix plan ready
+- [ ] Release notes and support owner clear

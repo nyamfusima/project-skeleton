@@ -1,0 +1,3 @@
+# Plan a production deployment
+
+Inspect the project and requirements. Determine runtime, region, expected traffic, data residency, budget, background jobs, networking, storage and operational needs. Compare suitable hosting options and recommend the simplest fit. Define environment separation, secrets, CI/CD, build/runtime commands, database migrations, health checks, logs/metrics/alerts, domain/TLS, backups, smoke tests and rollback. Provide a staged deployment checklist and exact commands only after confirming the actual platform/project configuration. Do not assume credentials or cloud access.

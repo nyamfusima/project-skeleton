@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from app.settings import settings
 
-app = FastAPI(title="Assessment Starter API", version="0.1.0")
+app = FastAPI(title="Project Skeleton Reference API", version="0.1.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[settings.frontend_origin],

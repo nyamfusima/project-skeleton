@@ -1,0 +1,3 @@
+# Security review
+
+Review the changed feature and its data flows. Map actors, sensitive data and trust boundaries. Inspect authentication vs authorization, ownership/tenant isolation, input validation, injection, file uploads, SSRF, CORS/cookies/CSRF, rate limits, secrets, error/log leakage, webhooks, background jobs, dependency/config risks and least privilege. For AI features inspect prompt injection, retrieval poisoning, tool permissions, data exfiltration and unsafe generated code/SQL. Report only evidence-based findings with severity, impact, location, remediation and verification tests. State scope and limitations; do not claim a penetration test was performed.

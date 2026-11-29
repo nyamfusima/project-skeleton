@@ -1,0 +1,12 @@
+# Frontend review checklist
+- [ ] Clear hierarchy and coherent visual direction
+- [ ] Design tokens and consistent components
+- [ ] Real content; no fake metrics or placeholder copy
+- [ ] No gratuitous gradients, glow, glass or card overload
+- [ ] All controls work; forms validate and give feedback
+- [ ] Loading, empty, error, success and disabled states
+- [ ] Responsive narrow/mobile and desktop layouts
+- [ ] Semantic HTML, labels, keyboard flow and visible focus
+- [ ] Contrast and reduced-motion behavior checked
+- [ ] Icons and imagery consistent and relevant
+- [ ] Dependencies, licenses and component source reviewed

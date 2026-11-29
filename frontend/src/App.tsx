@@ -25,9 +25,9 @@ export default function App() {
   return (
     <main className="shell">
       <section className="panel">
-        <p className="eyebrow">AI ENGINEERING STARTER</p>
+        <p className="eyebrow">PROJECT SKELETON REFERENCE</p>
         <h1>Build. Validate. Ship.</h1>
-        <p className="intro">A minimal full-stack foundation. Verify the UI-to-API connection before adding assessment-specific functionality.</p>
+        <p className="intro">A minimal full-stack foundation. Verify the UI-to-API connection before adding project-specific functionality.</p>
         <form onSubmit={handleSubmit}>
           <label htmlFor="message">Try the demo endpoint</label>
           <textarea id="message" value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Describe what you want the application to do..." maxLength={2000} required />

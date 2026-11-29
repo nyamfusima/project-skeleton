@@ -1,27 +1,31 @@
+# Secrets and local environment
 .env
 .env.*
 !.env.example
-*.pem
-*.key
+!.env.*.example
+
+# Python
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.venv/
-venv/
-.coverage
-htmlcov/
+
+# Node
 node_modules/
 dist/
-.vite/
 coverage/
-.vscode/*
-!.vscode/extensions.json
-.idea/
+.vite/
+
+# OS / IDE
 .DS_Store
 Thumbs.db
+.idea/
+.vscode/*.log
+
+# Logs and local data
+*.log
 *.sqlite3
 *.db
-logs/
-tmp/

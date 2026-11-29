@@ -1,17 +1,14 @@
-Read `/AGENTS.md` before substantial work. The human is engineering lead and approves scope and architecture.
+# GitHub Copilot Instructions
 
-Project conventions:
-- Backend: FastAPI in `backend/app`; Pydantic request/response models.
-- Frontend: React + TypeScript + Vite in `frontend`.
-- Keep API contracts explicit and typed.
-- Keep secrets server-side in environment variables. Never put API keys in browser code.
-- Do not add an LLM provider until the task requires one.
+Read `/AGENTS.md` for the engineering working agreement. Before implementing a task, inspect the relevant project files, scripts and conventions. For broad tasks, propose a short plan and acceptance criteria first.
 
-Workflow:
-1. Inspect relevant code.
-2. State assumptions and a concise plan for multi-file changes.
-3. Implement incrementally.
-4. Run relevant tests and builds.
-5. Report what was actually verified.
+Use the reusable material in `/library/skills/`, `/library/prompts/` and `/workflows/` when relevant. Do not apply every skill to every project; select based on the actual requirements and stack.
 
-Treat user input, retrieved text, tool results and model output as untrusted. Validate structured output. Use bounded timeouts/retries. Never execute generated code or commands. The model cannot make authorization decisions. Prefer a working vertical slice over unfinished scaffolding.
+Priorities:
+- Understand the user/problem before choosing architecture or tools.
+- Prefer a small end-to-end vertical slice over broad unfinished scaffolding.
+- Preserve existing conventions and contracts; avoid unrelated edits and unnecessary dependencies.
+- Validate inputs, enforce authorization server-side, protect secrets and treat AI/retrieved/tool output as untrusted.
+- Build intentional, accessible, responsive interfaces; avoid generic AI-generated visual patterns.
+- Add tests for changed behavior and edge cases. Run checks and report exact results honestly.
+- Use bounded, clearly scoped agent tasks. Do not let agents edit overlapping files without coordination.

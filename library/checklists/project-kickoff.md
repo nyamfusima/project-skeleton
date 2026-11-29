@@ -1,0 +1,11 @@
+# Project kickoff checklist
+- [ ] Problem, user and current workflow understood
+- [ ] Desired outcomes and success measures defined
+- [ ] Functional/non-functional requirements and non-goals written
+- [ ] MVP scope and acceptance criteria agreed
+- [ ] Data classification, privacy and permissions considered
+- [ ] Integrations, dependencies, budget and constraints known
+- [ ] Stack options compared and decision recorded
+- [ ] Architecture, data flow and API contracts reviewed
+- [ ] Risks, assumptions and open questions visible
+- [ ] First vertical slice and verification plan selected

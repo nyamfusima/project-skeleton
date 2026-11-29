@@ -1,0 +1,13 @@
+# API security checklist
+- [ ] Authentication and per-resource authorization
+- [ ] Ownership and tenant isolation
+- [ ] Input validation, payload limits and safe parsing
+- [ ] Parameterized DB queries; no unsafe shell/code execution
+- [ ] Secrets protected; logs/errors redacted
+- [ ] CORS, cookies, CSRF, TLS and security headers
+- [ ] Rate limits and abuse controls
+- [ ] Upload, webhook, SSRF and background-job protections
+- [ ] Timeouts, bounded retries and idempotency where needed
+- [ ] Least privilege for DB, cloud and integration credentials
+- [ ] AI prompt injection/tool permissions/output validation where applicable
+- [ ] Dependency, container and CI permissions reviewed
