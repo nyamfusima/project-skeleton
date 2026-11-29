@@ -5,8 +5,9 @@
 - [ ] No gratuitous gradients, glow, glass or card overload
 - [ ] All controls work; forms validate and give feedback
 - [ ] Loading, empty, error, success and disabled states
-- [ ] Responsive narrow/mobile and desktop layouts
+- [ ] Intentional narrow/mobile, tablet and desktop layouts checked at recorded widths
 - [ ] Semantic HTML, labels, keyboard flow and visible focus
 - [ ] Contrast and reduced-motion behavior checked
 - [ ] Icons and imagery consistent and relevant
 - [ ] Dependencies, licenses and component source reviewed
+- [ ] QA confirms no unfinished placeholder content unless explicitly required

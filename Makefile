@@ -4,5 +4,5 @@ backend:
 frontend:
 	cd frontend && npm run dev
 test:
-	cd backend && pytest
+	cd backend && python -m pytest
 	cd frontend && npm run test && npm run build

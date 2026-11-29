@@ -1,0 +1,16 @@
+name: Docker build template
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image
+        run: docker build -t app-api:ci ./backend
+      - name: Build frontend image
+        run: docker build -t app-frontend:ci ./frontend

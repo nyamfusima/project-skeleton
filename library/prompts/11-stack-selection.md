@@ -1,0 +1,3 @@
+# Select a project stack
+
+Inspect the project brief, repository, team skills, hosting constraints, budget, data sensitivity, expected load, integration needs, and delivery timeline. Compare at least two plausible options only where a real choice exists. For each layer (client, API/runtime, data, identity, AI, jobs, hosting), explain fit, tradeoffs, operational burden, migration/exit cost, and uncertainty. Recommend the simplest stack that meets requirements; do not assume a toolkit's example stack. Cite current official documentation for version-sensitive features when browsing is available. Output decisions, rejected alternatives, prerequisites, and questions that could change the choice.

@@ -1,0 +1,3 @@
+# Generate architecture
+
+Using verified requirements and constraints, inspect the existing repo before proposing changes. Produce: system context and component diagram (Mermaid where useful), trust/data flows, module boundaries, deployment shape, key entities and ownership, API/event contracts where applicable, failure paths, security/privacy controls, and operational signals. Separate current state from proposed state. State assumptions and unresolved decisions. Prefer a modular monolith until load, ownership, or failure isolation justifies distribution. Identify the first vertical slice and migration path; do not generate code or invent provider contracts.

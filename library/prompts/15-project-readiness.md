@@ -1,0 +1,3 @@
+# Project readiness review
+
+Inspect repository files, workflows, scripts, and current implementation. Check problem/MVP/acceptance criteria, stack rationale, architecture/contracts, rules, secrets/env examples, validation and authorization, tests/CI, accessibility (if UI), data/privacy, deployment prerequisites, monitoring, rollback, and documentation. Tailor checks to actual project type; mark not applicable with reason. Report each item as verified, gap, or not verified with evidence/path and a prioritized next step. Do not run destructive commands or claim external service readiness without access.

@@ -1,0 +1,3 @@
+# Generate project-specific assistant rules
+
+Inspect this repository's README, package scripts, architecture, test commands, existing AGENTS.md, CLAUDE.md, Copilot instructions, and path rules. Preserve useful instructions and avoid duplicate/conflicting files. Produce concise project-specific rules for only the assistants used here, documenting architecture, commands, boundaries, security, UI conventions, and verification. Keep global rules brief and move path-specific details to native scoped instruction files. Do not claim commands work unless inspected or run. Show proposed files and explain additions/merges; do not overwrite unrelated rules.

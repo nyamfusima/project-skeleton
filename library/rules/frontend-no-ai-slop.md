@@ -22,10 +22,11 @@
 - Design responsive layouts intentionally and test narrow screens, not only desktop.
 
 ## Component sourcing
-- Prefer existing project components. Consider shadcn/ui, Radix, 21st.dev, Lucide and Motion when they fit.
+- Prefer existing project components. Consider shadcn/ui, Radix, 21st.dev, Magic UI, Lucide and Motion when they fit.
 - Inspect source, license, dependencies, accessibility, responsive behavior and bundle impact before adopting copied components.
 - Adapt imported components to project tokens; do not paste a visually inconsistent component unchanged.
 - Use realistic content and appropriate imagery. Avoid irrelevant stock imagery.
+- Check licensing/terms and compatibility for externally sourced components; do not assume gallery code is safe or maintained.
 
 ## Final review
-Compare implementation against the design brief. Check alignment, spacing, typography, density, responsive behavior, keyboard flow, contrast, real interactions and all UI states. Fix obvious inconsistencies before calling the work complete.
+Compare implementation against the design brief and product journey. Check at narrow/mobile, tablet and desktop widths; cover loading, empty, error, success and disabled states; test keyboard/focus, labels, contrast, reduced motion and real interactions. Finished screens use meaningful content rather than placeholders unless explicitly required. Fix obvious inconsistencies before calling the work complete. Use `library/checklists/frontend-review.md` for QA.

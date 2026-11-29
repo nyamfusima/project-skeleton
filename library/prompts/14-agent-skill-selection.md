@@ -1,0 +1,3 @@
+# Select project agents and skills
+
+Inspect project scope, stack, risk, team size, and existing assistant configuration. Select the smallest useful subset from this toolkit. For each selection state the concrete task it supports and when not to invoke it. Identify role overlap and assign ownership boundaries. Create native entry points only for assistants actually used; preserve existing content. Establish non-overlapping file ownership before parallel work and require every agent to inspect source and verify handoffs. Output selected roles/skills, paths, coordination rules, and omitted optional capabilities.
